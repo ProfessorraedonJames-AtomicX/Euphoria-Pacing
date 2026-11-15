@@ -24,10 +24,7 @@ public abstract class VideoSettingsScreenMixin extends OptionsSubScreen {
         if (this.list == null) return;
         this.list.addHeader(Component.translatable("options.euphoriapacing.header"));
         this.list.addSmall(new OptionInstance<?>[] {
-            EuphoriaPacingOptions.targetFps(),
-            EuphoriaPacingOptions.autoQuality()
-        });
-        this.list.addSmall(new OptionInstance<?>[] {
+            EuphoriaPacingOptions.autoQuality(),
             EuphoriaPacingOptions.blockEntityCulling(),
             EuphoriaPacingOptions.budgetedUploads()
         });
